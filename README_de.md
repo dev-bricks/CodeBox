@@ -369,8 +369,8 @@ CodeBox ist Teil des Entwickler-Ökosystems von **dev-bricks** und **ellmos-ai**
 | [dev-bricks/companion-for-agy](https://github.com/dev-bricks/companion-for-agy) | Node.js Orchestrierungs-Wrapper für Antigravity | `dev-bricks` |
 | automation-master (nicht öffentlich) | Task-Orchestrierung und Automations-Supervisor | `dev-bricks` |
 | [dev-bricks/automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) | Automationsbrücke für Claude Desktop | `dev-bricks` |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | AST-Analyse, Refactoring und Code-Diagnose MCP-Server | `ellmos-ai` |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | Dateisystem-Manipulation & Prozess-Supervisor MCP | `ellmos-ai` |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | AST-Analyse, Refactoring und Code-Diagnose MCP-Server | `ellmos-ai` |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | Dateisystem-Manipulation & Prozess-Supervisor MCP | `ellmos-ai` |
 | [doc-bricks/CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown) | Moderner ablenkungsfreier Markdown-Desktop-Editor | `doc-bricks` |
 | [file-bricks/ExplorerPro](https://github.com/file-bricks/ExplorerPro) | Lokaler Multi-Tab Desktop-Dateimanager | `file-bricks` |
 | [open-bricks/.github](https://github.com/open-bricks/.github) | Dachorganisation und Open-Source-Standards | `open-bricks` |

@@ -57,8 +57,8 @@ Part of the dev-bricks family. Python, MIT.
 - [companion-for-agy](https://github.com/dev-bricks/companion-for-agy): Node.js wrapper for the Antigravity TUI.
 - automation-master (not public): Task orchestration and automation supervisor.
 - [automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop): Automation bridge for Claude Desktop.
-- [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp): Code analysis and AST processing MCP server.
-- [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp): Filesystem and process orchestration MCP server.
+- [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp): Code analysis and AST processing MCP server.
+- [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp): Filesystem and process orchestration MCP server.
 - [CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown): Modern distraction-free Markdown desktop editor.
 - [ExplorerPro](https://github.com/file-bricks/ExplorerPro): Multi-tab local desktop file manager.
 - [open-bricks](https://github.com/open-bricks/.github): Umbrella open-source organization and standards.

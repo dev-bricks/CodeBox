@@ -369,8 +369,8 @@ CodeBox интегрируется с экосистемой инструмен�
 | [dev-bricks/companion-for-agy](https://github.com/dev-bricks/companion-for-agy) | Обёртка для оркестрации Antigravity на Node.js | `dev-bricks` |
 | automation-master (не публичный) | Оркестрация задач и супервизор автоматизации | `dev-bricks` |
 | [dev-bricks/automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) | Мост автоматизации для Claude Desktop | `dev-bricks` |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | MCP-сервер для AST-анализа, рефакторинга и диагностики кода | `ellmos-ai` |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | MCP для безопасной работы с файловой системой и супервизор процессов | `ellmos-ai` |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | MCP-сервер для AST-анализа, рефакторинга и диагностики кода | `ellmos-ai` |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | MCP для безопасной работы с файловой системой и супервизор процессов | `ellmos-ai` |
 | [doc-bricks/CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown) | Современный настольный редактор Markdown без отвлекающих элементов | `doc-bricks` |
 | [file-bricks/ExplorerPro](https://github.com/file-bricks/ExplorerPro) | Многовкладочный локальный настольный файловый менеджер | `file-bricks` |
 | [open-bricks/.github](https://github.com/open-bricks/.github) | Объединяющая организация с открытым исходным кодом и стандарты | `open-bricks` |
