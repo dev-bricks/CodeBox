@@ -369,8 +369,8 @@ CodeBox は、**open-bricks** の傘下にある **dev-bricks** および **ellm
 | [dev-bricks/companion-for-agy](https://github.com/dev-bricks/companion-for-agy) | Antigravity 向けの Node.js オーケストレーションラッパー | `dev-bricks` |
 | automation-master (非公開) | タスクオーケストレーションと自動化スーパーバイザ | `dev-bricks` |
 | [dev-bricks/automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) | Claude Desktop 向けの自動化ブリッジ | `dev-bricks` |
-| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | AST 解析、リファクタリング、コード診断の MCP サーバー | `ellmos-ai` |
-| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | 安全なファイルシステム操作とプロセススーパーバイザの MCP | `ellmos-ai` |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | AST 解析、リファクタリング、コード診断の MCP サーバー | `open201miles` |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | 安全なファイルシステム操作とプロセススーパーバイザの MCP | `open201miles` |
 | [doc-bricks/CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown) | 集中できるモダンな Markdown デスクトップエディタ | `doc-bricks` |
 | [file-bricks/ExplorerPro](https://github.com/file-bricks/ExplorerPro) | マルチタブのローカルデスクトップファイルマネージャ | `file-bricks` |
 | [open-bricks/.github](https://github.com/open-bricks/.github) | 傘下のオープンソース組織と標準 | `open-bricks` |

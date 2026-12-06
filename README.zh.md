@@ -369,8 +369,8 @@ CodeBox 与 **open-bricks** 旗下的 **dev-bricks** 和 **ellmos-ai** 开发者
 | [dev-bricks/companion-for-agy](https://github.com/dev-bricks/companion-for-agy) | 面向 Antigravity 的 Node.js 编排包装器 | `dev-bricks` |
 | automation-master（未公开） | 任务编排与自动化监督器 | `dev-bricks` |
 | [dev-bricks/automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) | Claude Desktop 的自动化桥接 | `dev-bricks` |
-| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | AST 分析、重构和代码诊断 MCP 服务器 | `ellmos-ai` |
-| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | 安全文件系统操作与进程监督 MCP | `ellmos-ai` |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | AST 分析、重构和代码诊断 MCP 服务器 | `open201miles` |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | 安全文件系统操作与进程监督 MCP | `open201miles` |
 | [doc-bricks/CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown) | 现代无干扰的 Markdown 桌面编辑器 | `doc-bricks` |
 | [file-bricks/ExplorerPro](https://github.com/file-bricks/ExplorerPro) | 多标签页本地桌面文件管理器 | `file-bricks` |
 | [open-bricks/.github](https://github.com/open-bricks/.github) | 综合性开源组织与标准 | `open-bricks` |
