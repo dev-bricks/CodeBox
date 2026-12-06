@@ -230,7 +230,10 @@ def test_sibling_ecosystem_and_urls() -> None:
         assert "companion-for-agy" in text
         assert "automation-master" in text
         assert "automizer-for-claude-desktop" in text
-        assert "ellmos-codecommander-mcp" in text
+        assert "open201miles/codecommander-mcp" in text
+        assert "open201miles/filecommander-mcp" in text
+        assert "ellmos-ai/ellmos-codecommander-mcp" not in text
+        assert "ellmos-ai/ellmos-filecommander-mcp" not in text
         assert "CleanMarkdown" in text
         assert "ExplorerPro" in text
 
