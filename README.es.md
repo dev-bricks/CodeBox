@@ -358,8 +358,8 @@ CodeBox se integra con el ecosistema de herramientas para desarrolladores de **d
 | [dev-bricks/companion-for-agy](https://github.com/dev-bricks/companion-for-agy) | Envoltorio de orquestación en Node.js para Antigravity | `dev-bricks` |
 | automation-master (no público) | Orquestador de tareas y supervisor de automatización | `dev-bricks` |
 | [dev-bricks/automizer-for-claude-desktop](https://github.com/dev-bricks/automizer-for-claude-desktop) | Puente de automatización para Claude Desktop | `dev-bricks` |
-| [ellmos-ai/ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | Servidor MCP de análisis AST, refactorización y diagnóstico | `ellmos-ai` |
-| [ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp) | Servidor MCP para manipulación segura de archivos y procesos | `ellmos-ai` |
+| [open201miles/codecommander-mcp](https://github.com/open201miles/codecommander-mcp) | Servidor MCP de análisis AST, refactorización y diagnóstico | `ellmos-ai` |
+| [open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp) | Servidor MCP para manipulación segura de archivos y procesos | `ellmos-ai` |
 | [doc-bricks/CleanMarkdown](https://github.com/doc-bricks/CleanMarkdown) | Editor de escritorio Markdown moderno y libre de distracciones | `doc-bricks` |
 | [file-bricks/ExplorerPro](https://github.com/file-bricks/ExplorerPro) | Administrador de archivos de escritorio local con múltiples pestañas | `file-bricks` |
 | [open-bricks/.github](https://github.com/open-bricks/.github) | Organización de código abierto matriz y estándares comunes | `open-bricks` |
